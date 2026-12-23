@@ -1,0 +1,1 @@
+{ "name": "mc026-test", "type": "module", "scripts": { "start": "node index.js" } }
